@@ -1,0 +1,10 @@
+fastapi
+pydantic
+uvicorn
+pandas
+streamlit
+openai
+langchain
+langchain-openai
+python-dotenv
+sqlalchemy

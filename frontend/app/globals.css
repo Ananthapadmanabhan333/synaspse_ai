@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Custom glowing effects for enterprise look */
+@layer utilities {
+  .glow {
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
+  }
+  .glow-accent {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+  }
+  .glow-destructive {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.15);
+  }
+}
